@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.navbar .logo {
+  margin: 30px;
+  background-color: #ffffff;
+  padding: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar .logo > img {
+  height: 120px;
+}
+
+form {
+  font-family: "Vend Sans", sans-serif;
+}
+.navbar {
+  height: 170px;
+  font-family: "Vend Sans", Courier, monospace;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.connect-header h1 {
+  padding-top: 25px;
+  text-align: right;
+}
+.nav-list .list {
+  font-family: "Vend Sans", Courier, monospace;
+  list-style: none;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+  margin: 20px;
+}
+.list li {
+  padding: 10px;
+  margin: 10px;
+}
+.list li a {
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+  letter-spacing: 1px;
+  color: #100c0c;
+}
+.list li a:hover {
+  background: #1d9bf0;
+  color: #ffffff;
+  border-radius: 10px;
+  height: auto;
+  padding: 10px;
+}
+.section-header {
+  margin-top: 0;
+  padding: 0 0 0 50%;
+  height: 90px;
+  background: #f2830cee;
+}
+.section-body {
+  position: relative;
+  height: 450px;
+  font-family: "Vend Sans", sans-serif;
+  background-color: #1b2d98;
+  padding: 60px;
+  margin: 0;
+}
+.section-body .left-img{
+    float: right;
+    margin-left: 15px;
+    width: 450px;
+}
+.footer {
+  border-radius: 5px;
+  margin: 0;
+  width: 100%;
+  max-width: 23rem;
+  background:white;
+  position: absolute;
+  top: 220px;
+  left: 5%;
+  height: 450px;
+  padding: 10px;
+}
+.footer-header {
+  margin: 10px;
+  text-align: center;
+}
+.footer-body {
+  padding: 10px;
+}
+#title {
+  color: #ffffff;
+}
+.connect-footer {
+  padding: 10px;
+}
+.footer-body #btn {
+  text-align: right;
+}
+.footer-body #btn button {
+  height: 30px;
+  width: è5px;
+  margin-right: 10px;
+  padding: 7px 10px 10px 10px;
+  border: none;
+  background-color: #0165e1;
+  color: #ffffff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.footer-body #btn button:hover {
+  background-color: #6777d5;
+  color: #100c0c;
+}
+.footer-body .email-pass {
+  width: 100%;
+  padding: 5px;
+  border-radius: 5px;
+}
+.connect-footer p {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.7rem;
+  font-weight: 700;
+  font-style: italic;
+}
+.connect-footer .link-i {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.connect-footer .link-i #facebook {
+  background: #0165e1;
+  border-radius: 50%;
+  padding: 5px;
+  cursor: pointer;
+  color: white;
+}
+.connect-footer .link-i #facebook:hover {
+  color: #100c0c;
+}
+.connect-footer .link-i #twitter {
+  background: #1d9bf0;
+  border-radius: 50%;
+  padding: 5px;
+  cursor: pointer;
+  color: white;
+}
+.connect-footer .link-i #twitter:hover {
+  color: #100c0c;
+}
+.connect-footer .link-i #google {
+  background: #ea4e49;
+  border-radius: 50%;
+  padding: 5px;
+  cursor: pointer;
+  color: #ffffff;
+}
+.connect-footer .link-i #google:hover {
+  color: #100c0c;
+}
+.footer p {
+  margin-left: 10px;
+  font-size: 0.8rem;
+}
+#mot,
+#titre,
+.footer p > span {
+  color: #1d9bf0;
+}
+.footer p > span {
+  cursor: pointer;
+}
+
+
